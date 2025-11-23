@@ -1,0 +1,86 @@
+/* Page background */
+body {
+  background: #f5f7fa;
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+}
+
+/* Outer container */
+form {
+  background: #ffffff;
+  width: 350px;
+  margin: 60px auto;
+  padding: 25px;
+  border-radius: 10px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+}
+
+/* Title */
+form h2 {
+  text-align: center;
+  margin-bottom: 20px;
+  color: #333;
+}
+
+/* Labels */
+label {
+  display: block;
+  font-size: 14px;
+  color: #333;
+  margin: 10px 0 5px;
+}
+
+/* Inputs */
+input[type="text"],
+input[type="email"],
+input[type="password"],
+input[type="username"] {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 14px;
+  margin-bottom: 10px;
+  transition: 0.3s ease;
+}
+
+input:focus {
+  border-color: #4a90e2;
+  outline: none;
+}
+
+/* Gender section */
+.gendermale,
+.genderfemale {
+  margin-top: 8px;
+  margin-right: 5px;
+}
+
+input[type="radio"] + label {
+  display: inline;
+  margin-right: 15px;
+}
+
+/* Submit button */
+button {
+  width: 100%;
+  padding: 10px;
+  margin-top: 15px;
+  background: #4a90e2;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  font-size: 15px;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+button:hover {
+  background: #3577c8;
+}
+.logined h2{
+   display: flex;
+   justify-content: center;
+   margin-top: 103px;
+}
